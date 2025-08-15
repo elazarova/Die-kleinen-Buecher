@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Die Kleinen Bücher / Малките книжки</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --pale-rose: #F7D1D1;
+            --soft-gray: #D1D1D1;
+            --mint: #A8D8D8;
+            --text-color: #333;
+        }
+        body { margin: 0; font-family: 'Lato', sans-serif; color: var(--text-color); background-color: #fff; }
+        header { background-color: var(--pale-rose); padding: 15px 40px; display: flex; justify-content: space-between; align-items: center; }
+        header img { height: 60px; }
+        nav a { margin-left: 20px; text-decoration: none; color: var(--text-color); font-weight: bold; cursor:pointer; }
+        .hero { background-color: var(--mint); color: #fff; text-align: center; padding: 100px 20px; }
+        .hero img { max-width: 150px; margin-bottom: 20px; }
+        .hero h2 { font-family: 'Playfair Display', serif; font-size: 3rem; margin-bottom: 20px; }
+        .hero p { font-size: 1.2rem; }
+        section { padding: 60px 20px; }
+        .section-title { font-family: 'Playfair Display', serif; font-size: 2rem; margin-bottom: 40px; text-align: center; }
+        .books-grid, .events-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; max-width: 1200px; margin: 0 auto; }
+        .book-card, .event-card { background-color: var(--soft-gray); padding: 20px; border-radius: 10px; transition: transform 0.3s; }
+        .book-card:hover, .event-card:hover { transform: scale(1.05); }
+        .book-card img, .event-card img { width: 100%; border-radius: 5px; margin-bottom: 15px; }
+        .book-card h3, .event-card h3 { margin: 0 0 10px 0; font-family: 'Playfair Display', serif; }
+        .book-card p, .event-card p { margin: 0; }
+        footer { background-color: var(--pale-rose); text-align: center; padding: 30px 20px; font-size: 0.9rem; }
+        .btn { display: inline-block; padding: 10px 20px; background-color: var(--mint); color: #fff; text-decoration: none; border-radius: 5px; font-weight: bold; transition: background 0.3s; }
+        .btn:hover { background-color: #6fcaca; }
+        .language-switch { cursor:pointer; margin-left:10px; font-weight:bold; }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="logo.png" alt="Die Kleinen Bücher / Малките книжки Logo">
+    <nav>
+        <span class="language-switch" onclick="setLanguage('de')">DE</span> | 
+        <span class="language-switch" onclick="setLanguage('bg')">BG</span>
+        <a href="#shop"><span class="de">Shop</span><span class="bg">Магазин</span></a>
+        <a href="#events"><span class="de">Events</span><span class="bg">Събития</span></a>
+        <a href="#about"><span class="de">About</span><span class="bg">За нас</span></a>
+        <a href="#donate"><span class="de">Donate</span><span class="bg">Дарете</span></a>
+    </nav>
+</header>
+
+<section class="hero">
+    <img src="logo.png" alt="Die Kleinen Bücher / Малките книжки Logo">
+    <h2><span class="de">Rediscover Stories. Relive Memories.</span><span class="bg">Открийте отново истории. Преживейте спомени.</span></h2>
+    <p><span class="de">Second-hand books and community events for every generation</span><span class="bg">Втора употреба книги и общностни събития за всяко поколение</span></p>
+    <a href="#shop" class="btn"><span class="de">Shop Now</span><span class="bg">Вижте книгите</span></a>
+</section>
+
+<section id="shop">
+    <h2 class="section-title"><span class="de">Our Books</span><span class="bg">Нашите книги</span></h2>
+    <div class="books-grid">
+        <div class="book-card">
+            <img src="https://via.placeholder.com/200x300" alt="Book Cover">
+            <h3><span class="de">Children's Classics</span><span class="bg">Класики за деца</span></h3>
+            <p><span class="de">Gently used books to spark imagination and joy.</span><span class="bg">Леко използвани книги, които вдъхновяват въображение и радост.</span></p>
+        </div>
+        <div class="book-card">
+            <img src="https://via.placeholder.com/200x300" alt="Book Cover">
+            <h3><span class="de">Local Authors</span><span class="bg">Местни автори</span></h3>
+            <p><span class="de">Discover stories written by talented local writers.</span><span class="bg">Открийте истории, написани от талантливи местни писатели.</span></p>
+        </div>
+        <div class="book-card">
+            <img src="https://via.placeholder.com/200x300" alt="Book Cover">
+            <h3><span class="de">Vintage Finds</span><span class="bg">Винтидж книги</span></h3>
+            <p><span class="de">Unique books with history and character.</span><span class="bg">Уникални книги с история и характер.</span></p>
+        </div>
+    </div>
+</section>
+
+<section id="events">
+    <h2 class="section-title"><span class="de">Upcoming Events</span><span class="bg">Предстоящи събития</span></h2>
+    <div class="events-grid">
+        <div class="event-card">
+            <img src="https://via.placeholder.com/400x200" alt="Event">
+            <h3><span class="de">Storytime for Kids</span><span class="bg">Четене на приказки за деца</span></h3>
+            <p><span class="de">Every Saturday at 11 AM. Fun and learning for all children.</span><span class="bg">Всяка събота в 11 ч. Забавление и учене за всички деца.</span></p>
+        </div>
+        <div class="event-card">
+            <img src="https://via.placeholder.com/400x200" alt="Event">
+            <h3><span class="de">Book Swap Meetup</span><span class="bg">Среща за размяна на книги</span></h3>
+            <p><span class="de">Bring your books and exchange them with the community.</span><span class="bg">Донесете вашите книги и ги разменете с общността.</span></p>
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title"><span class="de">About Us</span><span class="bg">За нас</span></h2>
+    <p style="max-width:800px;margin:0 auto;text-align:center;">
+        <span class="de">Die Kleinen Bücher / Малките книжки is a social enterprise dedicated to bringing communities together through the joy of reading. We offer second-hand books and host events to encourage learning, sharing, and nostalgia for all ages.</span>
+        <span class="bg">Die Kleinen Bücher / Малките книжки е социално предприятие, което обединява общността чрез радостта от четенето. Предлагаме книги втора употреба и организираме събития за учене, споделяне и носталгия за всички възрасти.</span>
+    </p>
+</section>
+
+<section id="donate">
+    <h2 class="section-title"><span class="de">Support Us</span><span class="bg">Подкрепете ни</span></h2>
+    <p style="max-width:800px;margin:0 auto;text-align:center;">
+        <span class="de">You can donate books, funds, or volunteer your time to help us grow our library and events. Every contribution brings us closer to our community goals.</span>
+        <span class="bg">Можете да дарите книги, средства или да отделите време като доброволец, за да ни помогнете да разширим библиотеката и събитията си. Всеки принос ни приближава до целите на общността.</span>
+    </p>
+    <div style="text-align:center;margin-top:20px;">
+        <a href="#" class="btn"><span class="de">Donate Now</span><span class="bg">Дарете сега</span></a>
+    </div>
+</section>
+
+<footer>
+    &copy; 2025 Die Kleinen Bücher / Малките книжки. <span class="de">All Rights Reserved.</span><span class="bg">Всички права запазени.</span>
+</footer>
+
+<script>
+    function setLanguage(lang) {
+        document.querySelectorAll('.de').forEach(el => el.style.display = lang==='de' ? 'inline' : 'none');
+        document.querySelectorAll('.bg').forEach(el => el.style.display = lang==='bg' ? 'inline' : 'none');
+    }
+    setLanguage('bg'); // default language
+</script>
+
+</body>
+</html>
